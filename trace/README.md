@@ -1,0 +1,3 @@
+# Selected redacted technical trajectory
+
+[tools.jsonl](tools.jsonl) contains timestamped calls and selected diagnostic lines from the Codex session. Step numbers associate outputs with their calls. Entries include algebraic exploration, tests of the far-pole estimate, searches for Mathlib lemmas, and successive Lean edits. The REPL stores strings between calls. Helpers named gl, gravextra and ga wrote and compiled project sources. These are excerpts from development, including unsuccessful attempts. Personal data, paths, unrelated work, other session content and repetitive outputs have been omitted. The final sources and complete build transcript are in the repository.

@@ -1,0 +1,377 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Compiling Certificate
+'Gravity.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Shape
+'Gravity.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Jets
+'Gravity.fromJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Pull
+Compiling AtMinimum
+'Gravity.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Line
+'Gravity.noMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Belt
+'Gravity.alongPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.rankOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PoleJets
+Compiling JetSmall
+JetSmall.lean:43:32: warning: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Gravity.Jets.signJetSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetThin
+'Gravity.Jets.signJetThin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetLower
+'Gravity.Jets.signJetLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetWide
+'Gravity.Jets.signJetWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Pieces
+'Gravity.Jets.upperID' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetTop0
+'Gravity.Jets.signJetTop0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetTop1
+'Gravity.Jets.signJetTop1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetTop2
+'Gravity.Jets.signJetTop2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetTop3
+'Gravity.Jets.signJetTop3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetTop4
+'Gravity.Jets.signJetTop4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetElim
+'Gravity.Jets.extraFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Eliminate
+'Gravity.Jets.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Event
+'Gravity.Jets.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Flat
+'Gravity.Jets.Flat.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Jets.Flat.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling EdgeCross
+'Gravity.Jets.signThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Jets.signMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BorderSigns
+'Gravity.Jets.edgeSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Jets.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DoubleInflection
+'Gravity.Jets.doubleInflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FarCubic
+'Gravity.farPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FarSigns
+'Gravity.nearSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.farSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FarGrow
+'Gravity.farGrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FarBound
+'Gravity.farBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Residual
+'Gravity.outerStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Variation
+'Gravity.tailGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FrontGain
+'Gravity.frontGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.middleGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling HalfGain
+'Gravity.halfGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FullGain
+'Gravity.fullGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.matrixPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BeltMatrix
+'Gravity.stableBelt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BeltIntegral
+'Gravity.stableIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Bounds
+Compiling Barrier
+'Gravity.strictInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Cap
+'Gravity.capBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Threshold
+'Gravity.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Inverse
+'Gravity.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Family
+'Gravity.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Ends
+'Gravity.smallLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Volume
+'Gravity.big' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Profile
+'Gravity.concaveLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Exist
+'Gravity.existsProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Cost
+'Gravity.strictBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Objective
+'Gravity.penVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Optimum
+'Gravity.largeVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 49 project modules over 16 direct external imports
+Kernel replay passed for 1691 declarations.
+Compiling SupportCap
+'Gravity.capAtPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SingleBelt
+'Gravity.singleBelt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GapTest
+'Gravity.atMostOneGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Complement
+'Gravity.makeGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.zeroSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OneBelt
+'Gravity.oneBelt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Trim
+'Gravity.trimLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.trimRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TrimTest
+'Gravity.varError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.varConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FirstPeak
+'Gravity.affineOrPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.peakNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ConeTest
+'Gravity.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BeltReduction
+'Gravity.beltReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GreenSplit
+'Gravity.greenEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GreenSmooth
+'Gravity.sourceCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.greenDerivs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Face
+'Gravity.faceLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.faceRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ConePole
+'Gravity.noCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PoleLine
+'Gravity.poleSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Clamped
+'Gravity.stationaryStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FatouBound
+'Gravity.fatouBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadiusCone
+'Gravity.positiveRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadialLoad
+'Gravity.totalPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Trial
+'Gravity.loadLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TrialBound
+'Gravity.compareTrial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SlopeLimit
+'Gravity.slopeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FirstVariation
+'Gravity.firstVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.optimizerStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadiusRatios
+'Gravity.heightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SubRadius
+'Gravity.subRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling EndLimits
+'Gravity.continuousExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CompactRadius
+'Gravity.radiusCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadiusContinuity
+'Gravity.attractionLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.sizeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadiusExistence
+'Gravity.bestExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.fixedVolumeStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PenExist
+'Gravity.penExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PenPositive
+'Gravity.penPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PenScale
+'Gravity.correctMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AllVolumes
+'Gravity.allVolumes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationaryMass
+'Gravity.Stationary.sizeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling NoCollapse
+'Gravity.Stationary.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.smallZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LimitTests
+LimitTests.lean:28:48: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Gravity.limitRadial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.limitTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.noCollapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationaryClosed
+'Gravity.stationaryCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LowLevel
+'Gravity.lowUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Branch
+'Gravity.branchUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BranchResult
+'Gravity.branchResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ImplicitSlope
+'Gravity.levelD' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LevelTangent
+'Gravity.tangentD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.accNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling JetDeriv
+'Gravity.jetD2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PoleDiff
+'Gravity.J3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PairDiff
+'Gravity.G2D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.G3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CriticalData
+'Gravity.doubleData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling UniqueEvent
+'Gravity.uniqueEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GoodWide
+'Gravity.goodLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling NearAxis
+'Gravity.nearAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GapData
+'Gravity.flatLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.meetGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CapCont
+'Gravity.capCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GapSides
+'Gravity.startData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.endData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CapSheet
+'Gravity.Sheet.badLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Sheet.eventOfPast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Onset
+'Gravity.Sheet.onset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Onset.only' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Island
+'Gravity.Island.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling NoShrink
+'Gravity.Sheet.noShrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Sheet.island' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Intact
+'Gravity.Sheet.firstIntact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Sheet.noWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Unbroken
+'Gravity.Sheet.unbroken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Sheet.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CapConcave
+'Gravity.Sheet.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.supportData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CapsSolved
+'Gravity.capsSolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AllProfiles
+'Gravity.allProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.lowStationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.radiusReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltSign
+'Gravity.onlyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.tiltSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltScale
+'Gravity.RadialSystem.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltUnique
+'Gravity.RadialSystem.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltKernel
+'Gravity.secDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.secSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltClip
+'Gravity.cutSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.rateMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltMoment
+'Gravity.momentCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.rateCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltWings
+'Gravity.momentChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Wings.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltFreeze
+'Gravity.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Wings.rawMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltStable
+'Gravity.tiltStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.tiltRootUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltDensity
+'Gravity.massIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltOrder
+'Gravity.tiltHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.tiltAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltRadial
+'Gravity.tiltRadial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltSummit
+'Gravity.summitSelect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.strictCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TwoCaps
+'Gravity.Sheet.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.TwoCaps.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltReduction
+'Gravity.tiltReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling NoZeroLine
+'Gravity.noZeroLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltPeak
+'Gravity.Summits.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltMiddle
+'Gravity.Summits.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltForbidden
+'Gravity.Paired.hasNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltBlock
+'Gravity.Paired.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltChord
+'Gravity.capBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltEdges
+'Gravity.Summits.wings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltPulse
+'Gravity.Paired.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.Pulse.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TiltMinimum
+'Gravity.pulseMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RootGeometry
+'Gravity.rootGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.singleRemaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationGap
+'Gravity.stationaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationLine
+'Gravity.tiltedLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationSummit
+'Gravity.gapSummits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationWings
+'Gravity.gapWings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling StationLocation
+'Gravity.stationaryLocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.stationaryUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RadiusSolution
+'Gravity.radiusSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.radiusExplicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Sections
+'Gravity.sectionsVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.intervalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Chords
+'Gravity.chordArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SectionWidths
+'Gravity.widthAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.spanArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BrunnPlane
+'Gravity.brunnPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SolidRadius
+'Gravity.Solid.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Revolve
+'Gravity.revolveSolid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DiskIntegral
+'Gravity.diskArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.costSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DiskBest
+'Gravity.diskBest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.polarCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BodySlices
+'Gravity.bodySlices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Rearrange
+'Gravity.strictRearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PhysicalGravity
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'Gravity.poleIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.solidSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PC91424
+'Gravity.pc91424' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 153 project modules over 28 direct external imports
+Kernel replay passed for 2644 declarations.
